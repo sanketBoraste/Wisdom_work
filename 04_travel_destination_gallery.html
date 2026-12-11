@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Destination Gallery</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3e8d8;color:#3b2b21;font-family:Georgia,serif}
+header{padding:35px 7%;background:#593b2b;color:#fff4e5}header p{color:#e8d4bc}
+.gallery{display:flex;flex-wrap:wrap;gap:20px;padding:35px 7%}
+.place{flex:1 1 250px;min-height:280px;border-radius:14px;overflow:hidden;position:relative;background:linear-gradient(145deg,#bd9168,#76513a);display:flex;align-items:flex-end;transition:transform .25s;box-shadow:0 8px 20px #39291f22}
+.place:hover{transform:translateY(-6px) scale(1.01)}
+.place:nth-child(2){background:linear-gradient(145deg,#d5b58b,#80583f)}.place:nth-child(3){background:linear-gradient(145deg,#a5a17c,#555d42)}.place:nth-child(4){background:linear-gradient(145deg,#d4a47c,#8d5941)}.place:nth-child(5){background:linear-gradient(145deg,#a8b4ad,#4f6866)}
+.caption{width:100%;padding:22px;color:white;background:linear-gradient(transparent,#2b1b14cc)}.caption h2{margin:0 0 6px}.caption p{margin:0}
+</style>
+</head>
+<body>
+<header><h1>Somewhere Beautiful</h1><p>Five places to add to your travel wish list.</p></header>
+<div class="gallery">
+<div class="place"><div class="caption"><h2>Jaipur</h2><p>Palaces, pink streets and colourful bazaars.</p></div></div>
+<div class="place"><div class="caption"><h2>Goa</h2><p>Golden beaches and relaxed coastal life.</p></div></div>
+<div class="place"><div class="caption"><h2>Coorg</h2><p>Green hills, coffee estates and waterfalls.</p></div></div>
+<div class="place"><div class="caption"><h2>Varanasi</h2><p>Historic ghats and riverside culture.</p></div></div>
+<div class="place"><div class="caption"><h2>Udaipur</h2><p>Lakes, old streets and sunset views.</p></div></div>
+</div>
+</body>
+</html>

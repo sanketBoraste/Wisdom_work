@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Timeline and Progress Tracker</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:40px 20px;background:#f1e6d7;color:#39291f;font-family:Arial,sans-serif}
+.container{max-width:800px;margin:auto}.container h1{font-family:Georgia,serif}
+.timeline{display:flex;flex-direction:column;gap:18px;margin-top:28px}.step{display:flex;gap:18px;align-items:flex-start;background:#fffaf2;padding:20px;border-radius:12px;border:1px solid #ddc8ae;animation:appear .7s ease both}
+.dot{flex:0 0 42px;height:42px;border-radius:50%;background:#70472f;color:white;display:flex;align-items:center;justify-content:center;font-weight:bold}
+.content{flex:1}.content h3{margin:0 0 7px}.content p{margin:0;color:#765d4b;line-height:1.5}
+.track{height:9px;background:#e7d8c5;border-radius:20px;margin-top:12px;overflow:hidden}.bar{height:100%;background:#9a6847;border-radius:20px;animation:fill 1.2s ease both}
+@keyframes fill{from{width:0}}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body>
+<div class="container"><h1>My Learning Journey</h1><p>A simple timeline to track progress towards a new skill.</p>
+<div class="timeline">
+<div class="step"><div class="dot">1</div><div class="content"><h3>HTML Foundations</h3><p>Learn page structure, headings, links and forms. Completed.</p><div class="track"><div class="bar" style="width:100%"></div></div></div></div>
+<div class="step"><div class="dot">2</div><div class="content"><h3>CSS Essentials</h3><p>Practise colours, spacing, typography and Flexbox. In progress.</p><div class="track"><div class="bar" style="width:70%"></div></div></div></div>
+<div class="step"><div class="dot">3</div><div class="content"><h3>Responsive Design</h3><p>Build layouts that adapt to mobile, tablet and desktop.</p><div class="track"><div class="bar" style="width:30%"></div></div></div></div>
+<div class="step"><div class="dot">4</div><div class="content"><h3>Final Project</h3><p>Combine the skills into a complete website.</p><div class="track"><div class="bar" style="width:10%"></div></div></div></div>
+</div></div>
+</body>
+</html>
