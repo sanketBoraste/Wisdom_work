@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Showcase</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:35px 6%;font-family:Arial,sans-serif;background:#f1e6d7;color:#39291f}
+header{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:28px}header a{color:#70472f;text-decoration:none}
+.products{display:flex;gap:22px;flex-wrap:wrap}.product{flex:1 1 220px;background:#fffaf2;border:1px solid #ddc8ae;border-radius:14px;padding:18px;transition:.25s}.product:hover{transform:translateY(-6px);box-shadow:0 12px 24px #4a302018}
+.visual{height:170px;border-radius:10px;background:linear-gradient(135deg,#d8b995,#8e6245);display:flex;align-items:center;justify-content:center;font-size:60px;color:#fff8ed}
+.product:nth-child(2) .visual{background:linear-gradient(135deg,#c6b99a,#69704f)}.product:nth-child(3) .visual{background:linear-gradient(135deg,#d7a18a,#8d5140)}
+.badge{display:inline-block;margin-top:15px;background:#ead8c2;color:#70472f;padding:5px 9px;border-radius:20px;font-size:12px}
+.price{font-size:22px;font-weight:bold;color:#70472f}button{border:0;background:#70472f;color:white;padding:11px 15px;border-radius:7px;cursor:pointer}
+</style>
+</head>
+<body>
+<header><h1>Everyday Finds</h1><a href="#">Your Basket · 0</a></header>
+<div class="products">
+<div class="product"><div class="visual">⌚</div><span class="badge">BESTSELLER</span><h2>Classic Watch</h2><p>Minimal design with a timeless finish.</p><p class="price">₹1,499</p><button>Add to basket</button></div>
+<div class="product"><div class="visual">🎒</div><span class="badge">NEW ARRIVAL</span><h2>Canvas Backpack</h2><p>Roomy, practical and ready for daily use.</p><p class="price">₹1,099</p><button>Add to basket</button></div>
+<div class="product"><div class="visual">🎧</div><span class="badge">SALE</span><h2>Studio Headphones</h2><p>Comfortable listening with warm sound.</p><p class="price">₹1,899</p><button>Add to basket</button></div>
+</div>
+</body>
+</html>
