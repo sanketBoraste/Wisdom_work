@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple text converter and string analysis tool">
+    <title>String Converter</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <p class="eyebrow">Text utility</p>
+            <h1 class="title">String Converter</h1>
+        </header>
+
+        <section class="converter" aria-labelledby="input-label">
+            <label id="input-label" for="inputString">Enter your text</label>
+            <textarea id="inputString" placeholder="Type or paste something here..." spellcheck="true"></textarea>
+        </section>
+
+        <section class="result" aria-live="polite" aria-label="Conversion result">
+            <span class="result-label">Result</span>
+            <output id="result">Your result will appear here</output>
+        </section>
+
+        <section class="buttons" aria-label="String operations">
+            <div class="button-set">
+                <button type="button" data-action="vowels">Check vowels</button>
+                <button type="button" data-action="consonants">Check consonants</button>
+                <button type="button" data-action="spaces">Count spaces</button>
+                <button type="button" data-action="lines">Count new lines</button>
+            </div>
+            <div class="button-set">
+                <button type="button" data-action="lower">Lower case</button>
+                <button type="button" data-action="upper">Upper case</button>
+                <button type="button" data-action="title">Title case</button>
+                <button type="button" data-action="palindrome">Check palindrome</button>
+            </div>
+            <div class="button-set">
+                <button type="button" data-action="first-word">Extract first word</button>
+                <button type="button" data-action="replace-spaces">Replace spaces</button>
+                <button type="button" data-action="reverse">Reverse text</button>
+                <button type="button" data-action="sort">Sort words</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
